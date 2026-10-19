@@ -1,0 +1,6 @@
+args:
+  - ["yarn@4.18.0"]
+facts:
+  corepack.CorepackPackages: {}
+commands:
+  - corepack install --global yarn@4.18.0

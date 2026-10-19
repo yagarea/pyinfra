@@ -1,0 +1,9 @@
+args:
+  - ["yarn"]
+kwargs:
+  present: false
+facts:
+  corepack.CorepackPackages:
+    pnpm: ["10.15.1"]
+commands: []
+noop_description: "package yarn is not installed"

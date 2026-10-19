@@ -1,0 +1,7 @@
+args:
+  - ["pnpm@latest"]
+facts:
+  corepack.CorepackPackages:
+    pnpm: ["10.15.1"]
+commands: []
+noop_description: "package pnpm is installed (10.15.1)"

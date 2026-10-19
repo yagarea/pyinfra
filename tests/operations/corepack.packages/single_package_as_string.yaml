@@ -1,0 +1,6 @@
+args:
+  - pnpm
+facts:
+  corepack.CorepackPackages: {}
+commands:
+  - corepack install --global pnpm

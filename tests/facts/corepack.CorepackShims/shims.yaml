@@ -1,0 +1,8 @@
+command: 'install_directory="$(dirname "$(command -v corepack)")"; for shim in npm npx pnpm pnpx yarn yarnpkg; do if test -L "$install_directory/$shim"; then case "$(readlink "$install_directory/$shim")" in */corepack/dist/*.js) echo "$shim" ;; esac; fi; done'
+requires_command: corepack
+output: |
+  pnpm
+  pnpx
+  yarn
+  yarnpkg
+fact: ["pnpm", "pnpx", "yarn", "yarnpkg"]

@@ -1,0 +1,7 @@
+kwargs:
+  packages: ["pnpm", "pnpm"]
+facts:
+  corepack.CorepackShims:
+    install_directory=None: []
+commands:
+  - corepack enable pnpm

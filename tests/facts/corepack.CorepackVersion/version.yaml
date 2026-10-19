@@ -1,0 +1,5 @@
+command: corepack --version
+requires_command: corepack
+output: |
+  0.36.0
+fact: "0.36.0"

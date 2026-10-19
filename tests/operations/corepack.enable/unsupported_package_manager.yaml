@@ -1,0 +1,9 @@
+kwargs:
+  packages: ["bun"]
+facts:
+  corepack.CorepackShims:
+    install_directory=None: []
+exception:
+  name: OperationError
+  message: "corepack does not manage bun, expected one of: npm, pnpm, yarn"
+commands: []

@@ -1,0 +1,7 @@
+kwargs:
+  install_directory: "/bin dir; rm -rf /"
+facts:
+  corepack.CorepackShims:
+    "install_directory=/bin dir; rm -rf /": []
+commands:
+  - "corepack enable --install-directory '/bin dir; rm -rf /' pnpm yarn"

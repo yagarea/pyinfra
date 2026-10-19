@@ -1,0 +1,8 @@
+args:
+  - ["bun@1.2.0"]
+facts:
+  corepack.CorepackPackages: {}
+exception:
+  name: OperationError
+  message: "corepack does not manage bun, expected one of: npm, pnpm, yarn"
+commands: []

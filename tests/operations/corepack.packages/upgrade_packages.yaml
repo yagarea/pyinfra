@@ -1,0 +1,10 @@
+args:
+  - ["pnpm", "yarn@4.18.0"]
+kwargs:
+  latest: true
+facts:
+  corepack.CorepackPackages:
+    pnpm: ["10.15.1"]
+    yarn: ["4.18.0"]
+commands:
+  - corepack install --global pnpm

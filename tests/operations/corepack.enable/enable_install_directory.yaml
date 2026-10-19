@@ -1,0 +1,7 @@
+kwargs:
+  install_directory: /usr/local/bin
+facts:
+  corepack.CorepackShims:
+    install_directory=/usr/local/bin: []
+commands:
+  - corepack enable --install-directory /usr/local/bin pnpm yarn

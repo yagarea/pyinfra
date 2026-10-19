@@ -1,0 +1,9 @@
+command: 'corepack_home="${COREPACK_HOME:-${XDG_CACHE_HOME:-$HOME/.cache}/node/corepack}"; ! test -e "$corepack_home/lastKnownGood.json" || cat "$corepack_home/lastKnownGood.json"'
+requires_command: corepack
+output: |
+  {
+    "pnpm": "10.15.1+sha512.bd27e345",
+    "yarn": null
+  }
+fact:
+  pnpm: ["10.15.1"]

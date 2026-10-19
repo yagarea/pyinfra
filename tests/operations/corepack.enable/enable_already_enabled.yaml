@@ -1,0 +1,5 @@
+facts:
+  corepack.CorepackShims:
+    install_directory=None: ["pnpm", "pnpx", "yarn", "yarnpkg"]
+commands: []
+noop_description: "corepack shims for pnpm, yarn are installed"

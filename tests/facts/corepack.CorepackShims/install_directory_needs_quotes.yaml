@@ -1,0 +1,6 @@
+arg:
+  install_directory: "/bin dir; rm -rf /"
+command: 'install_directory=''/bin dir; rm -rf /''; for shim in npm npx pnpm pnpx yarn yarnpkg; do if test -L "$install_directory/$shim"; then case "$(readlink "$install_directory/$shim")" in */corepack/dist/*.js) echo "$shim" ;; esac; fi; done'
+requires_command: corepack
+output: ""
+fact: []
