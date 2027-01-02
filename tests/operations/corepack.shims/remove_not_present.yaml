@@ -1,7 +1,7 @@
 kwargs:
-  enabled: false
+  present: false
 facts:
   corepack.CorepackShims:
     install_directory=None: ["npm", "npx"]
 commands: []
-noop_description: "corepack shims for pnpm, yarn are not installed"
+noop_description: "corepack shims for pnpm, yarn are not present"

@@ -1,0 +1,10 @@
+kwargs:
+  packages: ["yarn", "bun", "deno"]
+  present: false
+facts:
+  corepack.CorepackShims:
+    install_directory=None: []
+exception:
+  name: OperationError
+  message: "corepack does not manage bun, deno, expected one of: npm, pnpm, yarn"
+commands: []

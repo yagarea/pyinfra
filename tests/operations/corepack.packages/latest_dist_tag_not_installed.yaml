@@ -1,0 +1,6 @@
+args:
+  - ["pnpm@latest"]
+facts:
+  corepack.CorepackPackages: {}
+commands:
+  - corepack install --global pnpm@latest

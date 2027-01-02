@@ -2,4 +2,4 @@ facts:
   corepack.CorepackShims:
     install_directory=None: ["pnpm", "pnpx"]
 commands:
-  - corepack enable pnpm yarn
+  - corepack enable yarn

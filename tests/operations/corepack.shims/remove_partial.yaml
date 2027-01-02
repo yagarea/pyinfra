@@ -1,0 +1,8 @@
+# A pnpm that is not a corepack shim must not be handed to `corepack disable`
+kwargs:
+  present: false
+facts:
+  corepack.CorepackShims:
+    install_directory=None: ["yarn", "yarnpkg"]
+commands:
+  - corepack disable yarn

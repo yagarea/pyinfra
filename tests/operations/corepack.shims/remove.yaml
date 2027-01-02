@@ -1,4 +1,5 @@
 args:
+  - null
   - false
 facts:
   corepack.CorepackShims:

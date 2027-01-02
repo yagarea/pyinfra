@@ -1,0 +1,7 @@
+kwargs:
+  packages: ["yarn", "npm", "pnpm"]
+facts:
+  corepack.CorepackShims:
+    install_directory=None: ["npm", "npx"]
+commands:
+  - corepack enable yarn pnpm

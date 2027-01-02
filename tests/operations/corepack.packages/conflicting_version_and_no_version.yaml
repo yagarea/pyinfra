@@ -1,0 +1,8 @@
+args:
+  - ["yarn", "yarn@4.18.0"]
+facts:
+  corepack.CorepackPackages: {}
+exception:
+  name: OperationError
+  message: "corepack has one default version per package manager, got several for: yarn"
+commands: []

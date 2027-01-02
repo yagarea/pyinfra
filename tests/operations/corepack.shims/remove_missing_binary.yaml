@@ -1,0 +1,7 @@
+kwargs:
+  present: false
+facts:
+  corepack.CorepackShims:
+    install_directory=None: ["pnpx"]
+commands:
+  - corepack disable pnpm

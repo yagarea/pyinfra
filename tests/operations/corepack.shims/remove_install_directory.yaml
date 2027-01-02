@@ -1,0 +1,8 @@
+kwargs:
+  present: false
+  install_directory: /usr/local/bin
+facts:
+  corepack.CorepackShims:
+    install_directory=/usr/local/bin: ["pnpm", "pnpx"]
+commands:
+  - corepack disable --install-directory /usr/local/bin pnpm

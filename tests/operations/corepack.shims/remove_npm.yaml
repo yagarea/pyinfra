@@ -1,0 +1,8 @@
+kwargs:
+  packages: npm
+  present: false
+facts:
+  corepack.CorepackShims:
+    install_directory=None: ["npm", "npx", "pnpm", "pnpx"]
+commands:
+  - corepack disable npm

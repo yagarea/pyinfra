@@ -1,7 +1,0 @@
-kwargs:
-  enabled: false
-facts:
-  corepack.CorepackShims:
-    install_directory=None: ["yarn", "yarnpkg"]
-commands:
-  - corepack disable pnpm yarn

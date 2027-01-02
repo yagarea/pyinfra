@@ -1,9 +1,0 @@
-args:
-  - ["pnpm@10.15.1"]
-kwargs:
-  present: false
-facts:
-  corepack.CorepackPackages:
-    pnpm: ["10.14.0"]
-commands: []
-noop_description: "package pnpm is not installed"

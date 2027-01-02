@@ -1,0 +1,6 @@
+# pnpx was replaced or deleted, so pnpm is shimmed again while yarn is left alone
+facts:
+  corepack.CorepackShims:
+    install_directory=None: ["pnpm", "yarn", "yarnpkg"]
+commands:
+  - corepack enable pnpm

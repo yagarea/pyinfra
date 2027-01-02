@@ -1,0 +1,6 @@
+args:
+  - ["pnpm@1; rm -rf /"]
+facts:
+  corepack.CorepackPackages: {}
+commands:
+  - "corepack install --global 'pnpm@1; rm -rf /'"

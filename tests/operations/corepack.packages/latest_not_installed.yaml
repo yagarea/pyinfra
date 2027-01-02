@@ -5,4 +5,4 @@ kwargs:
 facts:
   corepack.CorepackPackages: {}
 commands:
-  - corepack install --global pnpm
+  - corepack install --global pnpm@latest

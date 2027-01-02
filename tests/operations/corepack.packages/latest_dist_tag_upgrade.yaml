@@ -1,0 +1,9 @@
+args:
+  - ["pnpm@latest"]
+kwargs:
+  latest: true
+facts:
+  corepack.CorepackPackages:
+    pnpm: ["10.15.1"]
+commands:
+  - corepack install --global pnpm@latest

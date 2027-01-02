@@ -4,4 +4,4 @@ facts:
   corepack.CorepackPackages:
     pnpm: ["10.14.0"]
 commands:
-  - corepack install --global pnpm@10.15.1 yarn
+  - corepack install --global pnpm@10.15.1 yarn@latest

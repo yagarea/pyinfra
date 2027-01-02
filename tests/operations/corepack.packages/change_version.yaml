@@ -1,0 +1,7 @@
+args:
+  - ["pnpm@10.15.1"]
+facts:
+  corepack.CorepackPackages:
+    pnpm: ["10.16.0"]
+commands:
+  - corepack install --global pnpm@10.15.1
