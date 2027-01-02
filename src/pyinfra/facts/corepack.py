@@ -1,11 +1,11 @@
 """
-Facts for corepack, the package manager manager node ships with.
+Facts for corepack, which runs the node package managers npm, pnpm and yarn.
 See https://github.com/nodejs/corepack
 
-corepack keeps its state under the folder ``COREPACK_HOME`` points at, defaulting
-to ``$XDG_CACHE_HOME/node/corepack`` (or ``~/.cache/node/corepack``): the package
-manager versions it downloaded live in ``v1/<name>/<version>``, and the version it
-runs outside a project pinning its own is recorded in ``lastKnownGood.json``.
+corepack keeps its state per user, under the folder ``COREPACK_HOME`` points at,
+defaulting to ``$XDG_CACHE_HOME/node/corepack`` (or ``~/.cache/node/corepack``).
+The version of a package manager it runs outside a project pinning its own is
+recorded there in ``lastKnownGood.json``.
 """
 
 from __future__ import annotations
@@ -36,9 +36,7 @@ DEFAULT_PACKAGE_MANAGERS = ("pnpm", "yarn")
 # Mirrors corepack's own ``getCorepackHomeFolder()``, minus its Windows branch.
 COREPACK_HOME = "${COREPACK_HOME:-${XDG_CACHE_HOME:-$HOME/.cache}/node/corepack}"
 
-# Where, inside the corepack home folder, the two bits of state live.
 LAST_KNOWN_GOOD_FILE = "lastKnownGood.json"
-INSTALL_FOLDER = "v1"
 
 # Walking the known shim names beats globbing the install directory, which is
 # usually a full ``bin`` folder.
@@ -83,7 +81,7 @@ class CorepackVersion(FactBase[str]):
 
 class CorepackPackages(FactBase[PackageVersionDict]):
     """
-    Returns a dict of the package managers corepack has installed system wide:
+    Returns a dict of the default version corepack has for each package manager:
 
     .. code:: python
 
@@ -91,10 +89,10 @@ class CorepackPackages(FactBase[PackageVersionDict]):
             "pnpm": {"10.15.1"},
         }
 
-    These are the versions ``corepack install --global`` recorded in
-    ``lastKnownGood.json``, the ones corepack runs outside a project pinning its own
-    ``packageManager``. The integrity hash corepack stores alongside each version is
-    stripped.
+    This is the version corepack runs outside a project pinning its own
+    ``packageManager``, as recorded in the ``lastKnownGood.json`` of the user the
+    fact runs as. Other versions corepack has downloaded are not listed, and the
+    integrity hash stored alongside a version is stripped.
     """
 
     @override
@@ -108,8 +106,7 @@ class CorepackPackages(FactBase[PackageVersionDict]):
 
     @override
     def command(self) -> StringCommand:
-        # A fact command that fails fails the host, so guard the file - corepack
-        # only writes it once a package manager has been installed globally.
+        # corepack only writes the file once a package manager has a default version
         return StringCommand(
             f'corepack_home="{COREPACK_HOME}";',
             f'! test -e "$corepack_home/{LAST_KNOWN_GOOD_FILE}"',
