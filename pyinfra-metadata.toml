@@ -340,6 +340,18 @@ path = "src/pyinfra/facts/pnpm.py"
 type = "fact"
 tags = ["package-manager", "javascript"]
 
+[pyinfra.plugins."corepack-ops"]
+name = "corepack"
+path = "src/pyinfra/operations/corepack.py"
+type = "operation"
+tags = ["package-manager", "javascript"]
+
+[pyinfra.plugins."corepack-facts"]
+name = "corepack"
+path = "src/pyinfra/facts/corepack.py"
+type = "fact"
+tags = ["package-manager", "javascript"]
+
 # Service Management
 [pyinfra.plugins."launchd-ops"]
 name = "launchd"
